@@ -1,0 +1,17 @@
+import hmac
+import hashlib
+
+def generate_hmac(key, message):
+    key_bytes = key.encode('utf-8')
+    message_bytes = message.encode('utf-8')
+    
+    # Create HMAC using SHA-256
+    hmac_obj = hmac.new(key_bytes, message_bytes, hashlib.sha256)
+    
+    return hmac_obj.hexdigest()
+
+key = "secret_key"
+message = "Hello, world!"
+
+mac = generate_hmac(key, message)
+print("HMAC:", mac)

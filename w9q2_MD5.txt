@@ -1,0 +1,6 @@
+import hashlib
+
+def md5_hash(message):
+    return hashlib.md5(message.encode('utf-8')).hexdigest()
+
+print(md5_hash("hello"))

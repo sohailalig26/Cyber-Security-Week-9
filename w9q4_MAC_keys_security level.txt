@@ -1,0 +1,15 @@
+import hmac
+import hashlib
+import time
+
+key = b'secret_key'
+message = b'Hello, this is a secure message'
+
+start = time.time()
+
+mac = hmac.new(key, message, hashlib.sha256).hexdigest()
+
+end = time.time()
+
+print("MAC:", mac)
+print("MAC Time:", end - start)

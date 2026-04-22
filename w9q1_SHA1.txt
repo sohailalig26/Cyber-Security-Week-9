@@ -1,0 +1,6 @@
+import hashlib
+
+def sha1_hash(message):
+    return hashlib.sha1(message.encode('utf-8')).hexdigest()
+
+print(sha1_hash("hello"))

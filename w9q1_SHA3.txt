@@ -1,0 +1,6 @@
+import hashlib
+
+def sha3_256_hash(message):
+    return hashlib.sha3_256(message.encode('utf-8')).hexdigest()
+
+print(sha3_256_hash("hello"))
